@@ -5,6 +5,22 @@
 <p align="center">Better filters, exports and clutter control for eBay.<br>
 A Tampermonkey userscript, also packaged for Chrome and Firefox.</p>
 
+## TL;DR
+
+Hides the eBay listings and junk sections you don't want, saves your searches with their filters, and backs up your watchlist, purchases and messages.
+
+**Download** (pick one)
+
+| Version | Get it | Install |
+| --- | --- | --- |
+| **Tampermonkey** | [Install the script](https://raw.githubusercontent.com/honeybugserial/declutter-for-ebay/main/ebay-toolkit-tampermonkey/eBay-Toolkit.user.js) | Click the link and Tampermonkey offers to install it |
+| **Chrome / Edge** | [ebay-toolkit-chrome.zip](https://github.com/honeybugserial/declutter-for-ebay/raw/main/ebay-toolkit-chrome.zip) | Unzip it, turn on Developer mode, then **Load unpacked** |
+| **Firefox** | [ebay-toolkit-firefox.xpi](https://github.com/honeybugserial/declutter-for-ebay/raw/main/ebay-toolkit-firefox.xpi) | Loads until you close Firefox (not signed by Mozilla yet) |
+
+Full steps are under [Installation](#installation).
+
+---
+
 ![Search results with the menu beside them](screenshots/01-overview.png)
 
 It puts a small menu on eBay's own pages. From there you can hide listings you don't want, save searches along with their filters, back up your watchlist, export your purchases, and remove the promo sections eBay puts everywhere.
