@@ -79,8 +79,6 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 - Different items with a similar shape on a plain white background could be treated as the same photo. Colors are now compared as well.
 
-The Chrome and Firefox packages are still version 2.31, so they don't have this fix yet.
-
 ### 2.26
 
 **Hide repeated photos, your way**
