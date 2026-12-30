@@ -81,7 +81,7 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 The Chrome and Firefox packages are still version 2.31, so they don't have this fix yet.
 
-### 2.31
+### 2.26
 
 **Hide repeated photos, your way**
 
