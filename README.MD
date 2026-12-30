@@ -253,3 +253,7 @@ Exported files can contain personal details, such as your order history, message
 ## Disclaimer
 
 This is an unofficial project. It is not affiliated with or endorsed by eBay or WatchCount.com. Waiting on response from Gary Busey, so TBD.
+
+
+
+[![Hits](https://hits.sh/github.com/honeybugserial/declutter-for-ebay.svg)](https://hits.sh/github.com/honeybugserial/declutter-for-ebay/)
