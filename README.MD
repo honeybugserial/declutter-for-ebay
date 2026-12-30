@@ -219,9 +219,20 @@ Exported files can contain personal details, such as your order history, message
 - **Everything is hidden:** press **Clear filters**. Your keywords stay in their boxes.
 - **A section you want is missing:** remove it from **Edit hidden sections list**, or untick **Hide junk sections**.
 - **A real photo is marked as stock, or the other way round:** the check is a guess and will get some wrong. Turn off **Hide likely stock photos** if you don't want to miss anything.
-- **A red error box appears:** open an issue with the text from the box, the type of page you were on, and your browser.
+- **A red error box appears:** open an issue with the text from the box, the type of page you were on, and your browser.**Clean link with a Copy button**, below the title on listing pages
 
-Please remove personal details, such as order numbers and addresses, from any screenshots you post.
+
+## Addendumings
+
+![A short listing link with a Copy button under the title](screenshots/20%20-%20CleanURL-Copy.png)
+
+**Export your purchase history** to HTML or CSV
+
+![The menu on the purchases page with two export buttons](screenshots/21%20-%20purchase-history.png)
+
+**Export your messages** to HTML
+
+![The Export chat button beside an open conversation](screenshots/22%20-%20messages.png)
 
 ## Disclaimer
 
