@@ -1,10 +1,15 @@
-# eBay Toolkit
+<p align="center"><img src="icon.png" alt="" width="128"></p>
 
-A Tampermonkey userscript that adds better filters, exports and clutter control to eBay.
+<h1 align="center">Declutter for eBay</h1>
+
+<p align="center">Better filters, exports and clutter control for eBay.<br>
+A Tampermonkey userscript, also packaged for Chrome and Firefox.</p>
+
+![Search results with the menu beside them](screenshots/01-overview.png)
 
 It puts a small menu on eBay's own pages. From there you can hide listings you don't want, save searches along with their filters, back up your watchlist, export your purchases, and remove the promo sections eBay puts everywhere.
 
-Works on **ebay.com** (the US site).
+Works on **ebay.com** (the US site). The menu itself is titled "eBay Toolkit".
 
 ## Screenshots
 
@@ -21,9 +26,6 @@ These show the real script running on a demo page with made-up listings, so eBay
 **Save a search with all its filters**
 
 ![The Quick Search Menu with three saved searches](screenshots/04-quick-searches.png)
-
-<details>
-<summary>More screenshots</summary>
 
 **Spot listings that share a photo**
 
@@ -44,8 +46,6 @@ These show the real script running on a demo page with made-up listings, so eBay
 **Purchases exported to HTML**
 
 ![An exported purchase list with totals and invoice links](screenshots/09-exported-purchases.png)
-
-</details>
 
 ## Features
 
@@ -80,12 +80,33 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 ## Installation
 
+Pick **one** of these. Running two versions at once puts two copies on the page. Each keeps its own settings.
+
+### Tampermonkey
+
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. In Chrome or Edge, Tampermonkey may also need permission to run userscripts. If the script doesn't start, check Tampermonkey's page in your browser's extension settings.
-3. Open `eBay-Toolkit.user.js` in this repository and click **Raw**. Tampermonkey should offer to install it.
+2. Open **[the userscript](https://raw.githubusercontent.com/honeybugserial/declutter-for-ebay/main/eBay-Toolkit-2.26.user.js)**. Tampermonkey should offer to install it.
+3. Open or refresh an eBay page.
+
+In Chrome or Edge, Tampermonkey may also need permission to run userscripts. If the script doesn't start, check Tampermonkey's page in your browser's extension settings.
+
+### Chrome and Edge
+
+Needs version 121 or newer.
+
+1. Download **[ebay-toolkit-chrome.zip](ebay-toolkit-chrome.zip?raw=true)** and unzip it into a folder you'll keep. The extension stops working if you delete the folder.
+2. Go to `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the folder.
 4. Open or refresh an eBay page.
 
-If the install page doesn't appear, create a new script in the Tampermonkey dashboard, replace everything in it with the contents of `eBay-Toolkit.user.js`, and save.
+### Firefox
+
+The Firefox package isn't signed by Mozilla yet, so regular Firefox only loads it temporarily, until you close the browser. For everyday use, install the Tampermonkey version instead.
+
+1. Download **[ebay-toolkit-firefox.xpi](ebay-toolkit-firefox.xpi?raw=true)**. If Firefox tries to install it and refuses, right-click the link and save it.
+2. Go to `about:debugging#/runtime/this-firefox`.
+3. Click **Load Temporary Add-on** and choose the file.
+4. If the menu doesn't appear on eBay, open the extension's **Permissions** in `about:addons` and allow access to ebay.com.
 
 ## Using the menu
 
@@ -136,7 +157,7 @@ Ended listings can't be added back. Try a small backup first to make sure it wor
 
 ## Privacy
 
-- Filters, saved searches and settings are stored in Tampermonkey on your own computer.
+- Filters, saved searches and settings are stored on your own computer, in Tampermonkey or in the extension.
 - The script has no analytics and no server of its own.
 - It downloads listing photos from eBay's image server (`i.ebayimg.com`) to compare photos and to save pictures in HTML exports.
 - Clicking a WatchCount button opens WatchCount.com with that listing's item number.
@@ -145,7 +166,7 @@ Exported files can contain personal details, such as your order history, message
 
 ## Troubleshooting
 
-- **The menu doesn't appear:** check that the script is enabled in Tampermonkey, then refresh the page.
+- **The menu doesn't appear:** check that the script or extension is turned on, then refresh the page.
 - **"No listings detected" or a filter stops working:** eBay changes its page layout from time to time, and the script may need an update.
 - **Everything is hidden:** press **Clear filters**. Your keywords stay in their boxes.
 - **A section you want is missing:** remove it from **Edit hidden sections list**, or untick **Hide junk sections**.
