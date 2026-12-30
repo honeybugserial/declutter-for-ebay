@@ -31,6 +31,14 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 ![Listings with the same photo outlined in red](screenshots/03-duplicate-photos.png)
 
+**Compare them side by side**
+
+![Three listings using the same photo, cheapest first](screenshots/11-compare-window.png)
+
+**Flag likely stock photos**
+
+![Yellow Stock photo tags on two listings](screenshots/10-stock-photos.png)
+
 **WatchCount buttons and More options**
 
 ![A WatchCount button under each listing title](screenshots/06-watchcount-and-more-options.png)
@@ -47,6 +55,39 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 ![An exported purchase list with totals and invoice links](screenshots/09-exported-purchases.png)
 
+## What's new
+
+### 2.32
+
+**Fixed**
+
+- Different items with a similar shape on a plain white background could be treated as the same photo. Colors are now compared as well.
+
+The Chrome and Firefox packages are still version 2.31, so they don't have this fix yet.
+
+### 2.31
+
+**Hide repeated photos, your way**
+
+- **Hide repeats** now keeps the cheapest listing instead of the first one. Delivery is counted when the results show it.
+- Choose how many listings must share a photo before any are hidden. The default is 2.
+- Keep repeats that have a different title, a different price, or both.
+
+**Spot likely stock photos** (experimental)
+
+- Mark or hide listings whose main photo looks like a stock picture rather than a photo of the actual item. Marked ones get a yellow **Stock photo?** tag.
+- This is a guess based on how even the photo's background is. Bright lightbox photos and cut-out backgrounds can be marked by mistake, and stock photos with a scene behind them can be missed. Try **Mark** before you use **Hide**.
+
+**Check what your filters are doing**
+
+- **View** links beside the price-range, shared photo and stock photo options open just those listings in their own window. Each one is tagged **Hidden** or **Showing**.
+- Listings that share a photo have a **Compare** bar along the bottom that opens all of them side by side, cheapest first.
+
+**Improvements**
+
+- The colored outline around listings that share a photo no longer covers the picture or title.
+- Quick searches now save the new photo options too.
+
 ## Features
 
 ### Search results
@@ -54,7 +95,9 @@ These show the real script running on a demo page with made-up listings, so eBay
 - **Keyword filters:** hide listings that don't contain your keywords, or hide the ones that do. Match all or any of the words, with whole-word and case-sensitive options.
 - **Condition filter:** hide listings by condition (Brand New, Open Box, Pre-Owned, Refurbished, Parts Only and more), with a count for each.
 - **Price ranges:** hide listings priced like "$5.00 to $40.00".
-- **Duplicate photos:** outline listings that share a main photo, even when it was re-uploaded by another seller, and optionally show only the first of each.
+- **Duplicate photos:** outline listings that share a main photo, even when it was re-uploaded by another seller, and optionally hide all but the cheapest.
+- **Stock photos (experimental):** mark or hide listings that seem to use a stock picture.
+- **Spot-checking:** open just the listings an option found, to see whether you agree with it.
 - **Quick Search Menu:** save a search and all its filters under a name. Run it again in one click, or apply just its filters to a different search.
 - **CSV export:** download the listings your filters are showing.
 - **WatchCount button:** an optional button on each listing that opens it on WatchCount.com.
@@ -85,7 +128,7 @@ Pick **one** of these. Running two versions at once puts two copies on the page.
 ### Tampermonkey
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. Open **[the userscript](https://raw.githubusercontent.com/honeybugserial/declutter-for-ebay/main/eBay-Toolkit-2.26.user.js)**. Tampermonkey should offer to install it.
+2. Open **[the userscript](https://raw.githubusercontent.com/honeybugserial/declutter-for-ebay/main/ebay-toolkit-tampermonkey/eBay-Toolkit.user.js)**. Tampermonkey should offer to install it.
 3. Open or refresh an eBay page.
 
 In Chrome or Edge, Tampermonkey may also need permission to run userscripts. If the script doesn't start, check Tampermonkey's page in your browser's extension settings.
@@ -143,6 +186,11 @@ const MENU = {
 
 If you have already dragged or resized the menu, press **Reset menu size and position** to see your new defaults.
 
+### Photo tips
+
+- An auction's current bid counts as its price, so a low bid can make it the "cheapest" of its group. Use eBay's Buy It Now filter if you want to leave auctions out.
+- Sellers often reuse one photo for different versions of an item. Turn on **Keep if the title is different** if you don't want those hidden.
+
 ## Restoring a watchlist
 
 eBay has no way to import a watchlist, so the script opens each listing in a second tab and presses eBay's **Add to watchlist** button for you.
@@ -170,6 +218,7 @@ Exported files can contain personal details, such as your order history, message
 - **"No listings detected" or a filter stops working:** eBay changes its page layout from time to time, and the script may need an update.
 - **Everything is hidden:** press **Clear filters**. Your keywords stay in their boxes.
 - **A section you want is missing:** remove it from **Edit hidden sections list**, or untick **Hide junk sections**.
+- **A real photo is marked as stock, or the other way round:** the check is a guess and will get some wrong. Turn off **Hide likely stock photos** if you don't want to miss anything.
 - **A red error box appears:** open an issue with the text from the box, the type of page you were on, and your browser.
 
 Please remove personal details, such as order numbers and addresses, from any screenshots you post.
