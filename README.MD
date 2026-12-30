@@ -57,7 +57,7 @@ These show the real script running on a demo page with made-up listings, so eBay
 
 ## What's new
 
-### 2.32
+### 2.31
 
 **Fixed**
 
